@@ -29,11 +29,7 @@ question -> model -> needs a tool? --yes--> run tool -> add result to history ->
 ```bash
 # 1. Install Ollama (https://ollama.com), then pull a model that supports tool calling
 ollama pull qwen2.5:7b
-
-# 2. Install the Python package
-pip install -r requirements.txt
-
-# 3. Ask the agent something
+# 2. Ask the agent something
 AGENT_MODEL=qwen2.5:7b python agent.py "What time is it now?"
 ```
 
